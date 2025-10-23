@@ -1,0 +1,1 @@
+python manage.py load_ipl_data --matches datasets/matches.csv --deliveries datasets/deliveries.csv

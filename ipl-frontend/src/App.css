@@ -1,0 +1,4 @@
+body { margin: 0; font-family: Roboto, Arial, sans-serif; }
+.app-container { padding: 16px; }
+.chart-paper { padding: 16px; }
+.header-title { flex-grow: 1; }
